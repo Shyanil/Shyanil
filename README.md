@@ -1,20 +1,76 @@
-# 💫 About Me:
-<br>🚀 Trying to contribute Open source  <br>🤖 Building Machine Learning & Deep Learning models that make a difference.  <br>💡 For me, ML & DL aren’t just concepts—they’re the real deal!  <br><br><br><br>
+<div align="center">
+
+# Hey, I'm Shyanil Mishra 👋
+
+### Head of Engineering @ [Quantrum](https://quantrum.in/)
+### *"Trade like it's real. Risk nothing but the fee."*
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Building+full-stack+SaaS+products;TypeScript+%2B+JavaScript+everywhere;Shipping+at+Quantrum;Open+Source+Contributor" alt="Typing SVG" />
+
+<br/>
+
+<a href="https://quantrum.in/" target="_blank"><img src="https://img.shields.io/badge/Quantrum-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Quantrum"/></a>
+<a href="https://www.linkedin.com/in/shyanil-mishra/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:shyanilmishra94@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+
+</div>
+
+<br/>
+
+## 🚀 About Me
+
+- 🏗️ **Head of Engineering** at **[Quantrum](https://quantrum.in/)** — *Trade like it's real. Risk nothing but the fee.*
+- 💻 Building **full-stack SaaS** products, end to end — frontend, backend, infra
+- 🧠 Specialized in **TypeScript** & **JavaScript**
+- 🌱 Contributing to Open Source, one PR at a time
+- ⚙️ I care about clean architecture, fast ship cycles, and products that actually work
+
+<br/>
+
+## 🛠️ Tech Stack
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,tailwind,postgres,mysql,docker,aws,azure,java,scala,py&theme=dark" alt="Skills"/>
+</p>
+
+<br/>
+
+## 📊 GitHub Stats
 
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shyanil-mishra/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shyanilmishra94@gmail.com) 
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=plastic&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=plastic&logo=microsoftazure&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![Scala](https://img.shields.io/badge/scala-%23DC322F.svg?style=plastic&logo=scala&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=plastic&logo=TensorFlow&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=plastic&logo=Keras&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=plastic&logo=scikit-learn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=plastic&logo=PyTorch&logoColor=white)
+<p align="center">
+<img src="https://streak-stats.demolab.com/?user=Shyanil&theme=radical&hide_border=true"/>
+</p>
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Shyanil&theme=radical&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Shyanil&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Shyanil&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Shyanil&theme=radical&hide_border=true"/>
+</p>
 
+<br/>
 
----
-[![](https://visitcount.itsvg.in/api?id=shyanilMishra&icon=0&color=0)](https://visitcount.itsvg.in)
+## 📌 Pinned Projects
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">
+  <a href="https://github.com/Shyanil/Health-Insurance-Premium-Predictor">
+    🔹 Health Insurance Premium Predictor
+  </a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://github.com/Shyanil/HyperFlow">
+    🔹 HyperFlow
+  </a>
+</p>
+
+<br/>
+
+<div align="center">
+
+<a href="https://visitcount.itsvg.in">
+  👁️ Profile Visitors
+</a>
+
+<br/>
+
+<sub>Trade like it's real. Risk nothing but the fee.</sub>
+
+</div>
