@@ -2,7 +2,7 @@
 
 # Hey, I'm Shyanil Mishra 👋
 
-### CTO @ [Quantrum](https://quantrum.in/)
+
 ### *"Trade like it's real. Risk nothing but the fee."*
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Building+full-stack+SaaS+products;TypeScript+%2B+JavaScript+everywhere;Shipping+at+Quantrum;Open+Source+Contributor" alt="Typing SVG" />
