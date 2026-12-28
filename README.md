@@ -9,7 +9,7 @@
 
 <br/>
 
-<a href="https://quantrum.in/" target="_blank"><img src="https://img.shields.io/badge/Quantrum-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Quantrum"/></a>
+
 <a href="https://www.linkedin.com/in/shyanil-mishra/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:shyanilmishra94@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
@@ -19,7 +19,6 @@
 
 ## 🚀 About Me
 
-- 🏗️ **Head of Engineering** at **[Quantrum](https://quantrum.in/)** — *Trade like it's real. Risk nothing but the fee.*
 - 💻 Building **full-stack SaaS** products, end to end — frontend, backend, infra
 - 🧠 Specialized in **TypeScript** & **JavaScript**
 - 🌱 Contributing to Open Source, one PR at a time
